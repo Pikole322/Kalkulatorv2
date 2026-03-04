@@ -1,4 +1,5 @@
 using System.Security.Authentication.ExtendedProtection;
+using System.Windows.Forms;
 
 namespace Kalkulatorv2
 {
@@ -39,6 +40,8 @@ namespace Kalkulatorv2
                 textBox2.Visible = false;
                 label2.Visible = true;
                 label3.Visible = true;
+                pictureBox1.SizeMode = PictureBoxSizeMode.StretchImage;
+                pictureBox1.Image = Image.FromFile(".\\matematyka-122.png");
             }
 
             if (WybranaOpcja == "Prostok¹t")
@@ -49,6 +52,8 @@ namespace Kalkulatorv2
                 textBox2.Visible = true;
                 label2.Visible = true;
                 label3.Visible = true;
+                pictureBox1.SizeMode = PictureBoxSizeMode.StretchImage;
+                pictureBox1.Image = Image.FromFile(".\\images.png");
             }
 
             if (WybranaOpcja == "Trójk¹t")
@@ -59,6 +64,8 @@ namespace Kalkulatorv2
                 textBox2.Visible = true;
                 label2.Visible = false;
                 label3.Visible = false;
+                pictureBox1.SizeMode = PictureBoxSizeMode.StretchImage;
+                pictureBox1.Image = Image.FromFile(".\\right-triangle-trigonometry-internal-angle-coseno-png-favpng-XdH5jS1kbjkAUc4UaL0WA9U3B.jpg");
             }
 
             if (WybranaOpcja == "Ko³o")
@@ -68,6 +75,8 @@ namespace Kalkulatorv2
                 textBox2.Visible = false;
                 label2.Visible = true;
                 label3.Visible = true;
+                pictureBox1.SizeMode = PictureBoxSizeMode.StretchImage;
+                pictureBox1.Image = Image.FromFile(".\\circle.png");
             }
         }
 
